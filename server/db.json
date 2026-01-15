@@ -1,0 +1,24 @@
+{
+    "signupdata": [
+      {
+        "fname": "Saurav",
+        "lname": "Kumar",
+        "phone": "8578062010",
+        "email": "sauravk372000@gmail.com",
+        "address": "Panditpur, Rajgir ",
+        "password": "Mani1234",
+        "cpassword": "Mani1234",
+        "id": "0016"
+      },
+      {
+        "id": "ac99",
+        "fname": "Manish",
+        "lname": "Sharma",
+        "address": "Ghaziabad",
+        "phone": "9873086828",
+        "email": "Mani.shiv21@gmail.com",
+        "password": "Mani1234",
+        "cpassword": "Mani1234"
+      }
+    ]
+  }
